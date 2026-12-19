@@ -3,7 +3,7 @@
 set -u
 cd "$(dirname "$0")/.."
 
-FR_REQUIRED=0
+FR_REQUIRED=1
 LINKEDIN='https://www.linkedin.com/in/kevld/'
 SAILY='https://saily.io'
 status=0
