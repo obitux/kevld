@@ -75,3 +75,8 @@ TypeScript · Node/Express · Rust · Python · Docker · Terraform · AI agents
   ou de bouée en séparateur, par exemple.
 - Les balises `hreflang`, les métadonnées Open Graph et la favicon.
 - La configuration de GitHub Pages (branche `main`, racine du dépôt).
+
+## Adresse
+
+Validé par Kevin : `https://obitux.github.io/kevld/`, sans domaine perso. Tous les liens internes
+sont relatifs, pour que le site marche sous le sous-chemin `/kevld/`.
