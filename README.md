@@ -26,5 +26,6 @@ mkdir -p /tmp/srv && ln -sfn "$PWD" /tmp/srv/kevld && python3 -m http.server 876
 ## Vérifier
 
 ```bash
-bash scripts/check.sh
+bash scripts/check.sh           # invariants des pages
+bash scripts/check-selftest.sh  # check.sh détecte bien les pages cassées
 ```
