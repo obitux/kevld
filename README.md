@@ -2,15 +2,19 @@
 
 Ma page perso : https://obitux.github.io/kevld/ (EN) et https://obitux.github.io/kevld/fr/ (FR).
 
-HTML et CSS écrits à la main, sans build ni dépendance, servis tels quels par GitHub Pages
-(branche `main`, racine du dépôt).
+HTML et CSS écrits à la main, sans build ni dépendance. À chaque push sur `main`, une GitHub Action
+(`.github/workflows/pages.yml`) lance les vérifications puis publie sur GitHub Pages les seuls
+fichiers du site (`scripts/build-site.sh`) : `docs/`, `scripts/` et ce README ne sont pas en ligne.
 
 | Fichier | Rôle |
 | --- | --- |
 | `index.html` | Page en anglais |
 | `fr/index.html` | Page en français |
 | `style.css` | Feuille de style commune (mode sombre automatique) |
+| `og.png` | Image d'aperçu (LinkedIn, etc.), 1200×630 |
 | `scripts/check.sh` | Vérifie les invariants des deux pages |
+| `scripts/check-selftest.sh` | Vérifie que `check.sh` détecte des pages cassées |
+| `scripts/build-site.sh` | Rassemble les fichiers publiés |
 
 Les liens internes doivent rester **relatifs** : le site vit sous `/kevld/`.
 
