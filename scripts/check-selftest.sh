@@ -8,7 +8,7 @@ status=0
 
 fresh() {
   rm -rf "$tmp/site" && mkdir -p "$tmp/site/fr" "$tmp/site/scripts"
-  cp "$root/index.html" "$root/style.css" "$tmp/site/"
+  cp "$root/index.html" "$root/style.css" "$root/og.png" "$tmp/site/"
   cp "$root/fr/index.html" "$tmp/site/fr/"
   cp "$root/scripts/check.sh" "$tmp/site/scripts/"
 }
